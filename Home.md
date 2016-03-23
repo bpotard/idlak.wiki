@@ -9,7 +9,7 @@ This page should be expanded in due time, but for now just some quick start inst
 
  2. Run DNN-TTS recipe:
 
-    `cd egs/tts_dnn_arctic/;`
+    `cd egs/tts_dnn_arctic/`
 
     `./run_48k.sh`
 
